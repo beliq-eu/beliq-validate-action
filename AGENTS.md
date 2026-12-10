@@ -36,9 +36,10 @@ version and a badge for how deep the check goes.
 - `valid` means the document passed the rule packs and schemas listed for its format, in the
   stated versions. It does not mean every recipient, validation tool or tax authority accepts it.
 - The depth of the check differs by format, and the badge says which: `Authority-checked` (the
-  authority's own rules), `Community-checked` (real business rules from an independent pack, not
-  the authority's own), `Schema-checked` (structure only, no business rules). Never show a
-  verdict as deeper than its badge.
+  published rules of the body responsible for the format, or CEN's EN 16931 rules where the
+  format applies them as CEN publishes them), `Community-checked` (real business rules from an
+  independent pack, not the responsible body's own), `Schema-checked` (structure only, no
+  business rules). Never show a verdict as deeper than its badge.
 - beliq is a format vendor, not a transmission operator.
 <!-- beliq-promise:end -->
 
