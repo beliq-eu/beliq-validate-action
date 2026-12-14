@@ -24,4 +24,4 @@ jobs:
       - run: ./scripts/check-action-pins.sh
 
   guard:
-    uses: beliq-eu/.github/.github/workflows/guard.yml@cb112c8af1d3bfda56a162b52582c9f3b6a2a7f9 # main
+    uses: beliq-eu/.github/.github/workflows/guard.yml@33f95405d38befffbc219e5ff7987228f69c652b # main
