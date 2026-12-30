@@ -25,3 +25,5 @@ jobs:
 
   guard:
     uses: beliq-eu/.github/.github/workflows/guard.yml@17758616173a564706b723bef01f45e357e949d9 # main
+    with:
+      source-paths: runner.mjs
